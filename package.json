@@ -1,0 +1,12 @@
+{
+  "name": "slack-frontend",
+  "version": "1.0.0",
+  "description": "Slack Block Kit frontend for PANDA WSU operations",
+  "main": "slack-actions.js",
+  "scripts": {
+    "start": "node slack-actions.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
